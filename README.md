@@ -1,0 +1,2 @@
+# sql-scripts
+Daily practice
